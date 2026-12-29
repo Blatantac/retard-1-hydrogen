@@ -1,0 +1,9 @@
+.venv/
+.research/
+__pycache__/
+*.pyc
+data/raw/
+data/corpus.txt
+data/*.bin
+checkpoints/
+*.tmp

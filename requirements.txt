@@ -1,0 +1,5 @@
+# PyTorch for the RX 9070 XT (gfx1201) on Windows is installed separately from AMD's ROCm index:
+#   pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1201]"
+numpy
+tokenizers
+pyarrow

@@ -1,0 +1,50 @@
+{
+  "docs": 415706,
+  "chars": 532112087,
+  "per_source": {
+    "shvn_brainrot": {
+      "docs": 61660,
+      "chars": 9138520
+    },
+    "genalpha_andy": {
+      "docs": 6000,
+      "chars": 657050
+    },
+    "grenishrai_conv": {
+      "docs": 20050,
+      "chars": 4135730
+    },
+    "svshrithik": {
+      "docs": 13120,
+      "chars": 2117860
+    },
+    "goofy_xk_large": {
+      "docs": 53370,
+      "chars": 12310320
+    },
+    "goofy_xk": {
+      "docs": 18870,
+      "chars": 4819890
+    },
+    "projolx_genz": {
+      "docs": 31700,
+      "chars": 5145140
+    },
+    "genz_slang": {
+      "docs": 17790,
+      "chars": 2847450
+    },
+    "urban_dictionary": {
+      "docs": 152934,
+      "chars": 47278118
+    },
+    "chan25": {
+      "docs": 22765,
+      "chars": 259162618
+    },
+    "chan3": {
+      "docs": 17447,
+      "chars": 184499391
+    }
+  }
+}
