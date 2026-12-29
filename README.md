@@ -98,6 +98,18 @@ Useful flags: `--max-steps N`, `--resume none|auto|<path>`, `--dtype bf16|fp16`,
 `--micro-batch-size`, `--grad-accum`, `--learning-rate`, `--eval-interval`,
 `--save-interval`, `--no-samples`.
 
+## Harness (Windows & Apple Silicon)
+
+An interactive cross-platform harness lives in a separate repository:
+**https://github.com/Blatantac/retard-1-hydrogen-harness**
+
+- `chat` REPL, one-shot `generate`, `meter`, `info`, and `fetch` commands
+- live **token-context meter** (bar, tokens used / 1,024, %, free, reply budget, trims)
+- KV-cached streaming generation with a byte-level incremental UTF-8 decoder
+- runs on Windows (ROCm / CUDA / CPU) and Apple Silicon Macs including M4 (MPS)
+- auto-downloads `best.pt` from the [v1.0 release](https://github.com/Blatantac/retard-1-hydrogen/releases/tag/v1.0)
+  (786.6 MB, SHA-256 `8b5fb65b…d9a4`) and bundles the tokenizer
+
 ## Training progress
 
 **Completed** all 13,326 steps (3 epochs, 436,633,600 tokens seen) in ~4 h total,
